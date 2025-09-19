@@ -1,0 +1,6 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": [],
+    "geminicodeassist.chat.changeView": "Default diff view",
+    "geminicodeassist.chat.automaticScrolling": false
+}

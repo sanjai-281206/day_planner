@@ -1,0 +1,6 @@
+a=init_db()
+              cursor=a.cursor()
+              cursor.execute("INSERT INTO userdetails (username,password) VALUES(?,?)",(username,password))
+              a.commit()
+              a.close()
+              return respondhome(username) 
