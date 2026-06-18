@@ -31,15 +31,15 @@ def respondhome(newuser):
 def login():
     a=request.cookies.get("cookie")
     if a:
-        return render_template("home.html")
+        return render_template("homepage.html")
     else:
-        return render_template("home.html")
+        return render_template("homepage.html")
 @app.route('/home',methods=['POST','GET'])
 def log():
     if request.method=='POST':
           c=request.cookies.get("cookie")
           if c:
-               return render_template("home.html")
+               return render_template("homepage.html")
           data=request.get_json()
           if not data:
               return jsonify({"error":"no data"}),400
