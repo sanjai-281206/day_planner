@@ -131,6 +131,8 @@ def remainder():
 
         
         
+
+        
         
 @app.route('/signin')
 def signin():
@@ -166,6 +168,8 @@ def usersignin():
             return respondhome(newuser)
     return render_template("homepage.html")
     
+
+
 
 
 
